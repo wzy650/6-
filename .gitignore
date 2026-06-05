@@ -1,0 +1,35 @@
+# 构建输出
+build/
+*.o
+*.obj
+*.exe
+*.lib
+*.dll
+*.so
+*.a
+
+# VS2015
+*.sdf
+*.suo
+*.user
+*.vcxproj.user
+.vs/
+Debug/
+Release/
+x64/
+Win32/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 测试临时文件
+test_*.txt
+
+# Claude Code
+.claude/
+
+# 日志
+*.log
